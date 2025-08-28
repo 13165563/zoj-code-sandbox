@@ -1,0 +1,40 @@
+spring:
+  application:
+    name: zoj-code-sandbox
+  profiles:
+    active: dev
+
+server:
+  port: 8080
+  servlet:
+    context-path: /
+
+api:
+  security:
+    trusted-keys:
+      - trusted_key_1
+      - trusted_key_2
+      - trusted_key_3
+      - accessKey123
+    secret-keys:
+      accessKey123: secretKey123
+      trusted_key_1: trusted_secret_1
+      trusted_key_2: trusted_secret_2
+      trusted_key_3: trusted_secret_3
+    authorization-key: zoj_code_sandbox_auth_key
+    signature-time-window: 600000  # 10分钟 (10 * 60 * 1000 ms)
+
+logging:
+  level:
+    com.zluolan.zojcodesandbox: info
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+  file:
+    name: logs/zoj-code-sandbox.log
+
+---
+spring:
+  config:
+    activate:
+      on-profile: ipv4

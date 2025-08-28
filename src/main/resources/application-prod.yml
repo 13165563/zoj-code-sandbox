@@ -1,0 +1,25 @@
+# 生产环境配置文件
+server:
+  port: 8080
+  address: 0.0.0.0
+
+management:
+  endpoints:
+    jmx:
+      exposure:
+        include: none
+
+# 禁用JMX相关功能和devtools
+spring:
+  jmx:
+    enabled: false
+  devtools:
+    restart:
+      enabled: false
+    livereload:
+      enabled: false
+  profiles:
+    active: ipv4
+  config:
+    activate:
+      on-profile: ipv4

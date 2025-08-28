@@ -1,0 +1,128 @@
+2025-08-27 20:37:23.498 [main] INFO  c.z.zojcodesandbox.ZojCodeSandboxApplicationTests - Starting ZojCodeSandboxApplicationTests using Java 17.0.15 with PID 9748 (started by zluolan in C:\ProgramFiles\AllCodeProjects\zoj-code-sandbox)
+2025-08-27 20:37:23.499 [main] INFO  c.z.zojcodesandbox.ZojCodeSandboxApplicationTests - The following 1 profile is active: "dev"
+2025-08-27 20:37:24.564 [main] INFO  o.s.b.a.logging.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-08-27 20:38:13.841 [SpringApplicationShutdownHook] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-27 20:38:13.848 [tomcat-shutdown] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-08-27 20:38:22.051 [main] INFO  c.zluolan.zojcodesandbox.ZojCodeSandboxApplication - Starting ZojCodeSandboxApplication using Java 17.0.16 with PID 20418 (/root/zoj-code-sandbox/target/classes started by root in /root/zoj-code-sandbox)
+2025-08-27 20:38:22.052 [main] INFO  c.zluolan.zojcodesandbox.ZojCodeSandboxApplication - The following 1 profile is active: "dev"
+2025-08-27 20:38:22.685 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-08-27 20:38:22.692 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-08-27 20:38:22.693 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-27 20:38:22.693 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-08-27 20:38:22.729 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-27 20:38:22.729 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 604 ms
+2025-08-27 20:38:22.941 [main] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - Docker镜像已存在: openjdk:17-alpine
+2025-08-27 20:38:23.220 [main] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 容器已创建并启动: fcdbc0c145858ec04b84f89260409b81ebccde7a80831d577f99869dbf173b9b
+2025-08-27 20:38:23.366 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-08-27 20:38:23.373 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-08-27 20:38:23.377 [main] INFO  c.zluolan.zojcodesandbox.ZojCodeSandboxApplication - Started ZojCodeSandboxApplication in 1.896 seconds (process running for 2.458)
+2025-08-27 20:38:23.379 [main] INFO  c.zluolan.zojcodesandbox.ZojCodeSandboxApplication - 代码沙箱服务启动成功
+2025-08-27 20:38:43.330 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-27 20:38:43.331 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-27 20:38:43.331 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-08-27 20:38:43.356 [http-nio-8080-exec-1] INFO  c.z.z.controller.CodeSandboxController - 收到代码执行请求，类型: null, 语言: java
+2025-08-27 20:38:43.356 [http-nio-8080-exec-1] INFO  c.z.z.controller.CodeSandboxController - 使用Docker代码沙箱实现（默认）
+2025-08-27 20:38:43.356 [http-nio-8080-exec-1] INFO  c.zluolan.zojcodesandbox.JavaCodeSandboxTemplate - 开始执行代码请求，语言: java，输入用例数量: 2
+2025-08-27 20:38:43.358 [http-nio-8080-exec-1] INFO  c.zluolan.zojcodesandbox.JavaCodeSandboxTemplate - 请求参数校验通过
+2025-08-27 20:38:43.376 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 代码已保存到文件: /root/zoj-code-sandbox/tmpCode/1756298323373_30/Main.java
+2025-08-27 20:38:43.376 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 开始编译代码: /root/zoj-code-sandbox/tmpCode/1756298323373_30/Main.java
+2025-08-27 20:38:43.547 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 临时容器已创建并启动: 6f05bfd7a1270a44f406761b9f8fb28bb92bba93ca333c671dd971424459a3fc，挂载目录: /root/zoj-code-sandbox/tmpCode/1756298323373_30
+2025-08-27 20:38:43.968 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 编译信息：Exit Code 0, Output: , Error: 
+2025-08-27 20:38:43.968 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 代码编译成功
+2025-08-27 20:38:44.032 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 临时编译容器已删除: 6f05bfd7a1270a44f406761b9f8fb28bb92bba93ca333c671dd971424459a3fc
+2025-08-27 20:38:44.032 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 开始执行代码，输入用例数量: 2
+2025-08-27 20:38:44.218 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 临时容器已创建并启动: 4c9fc08d80d4b7a970170ef1fcbf5de9a538a09122bf37699bbfc4484b809e79，挂载目录: /root/zoj-code-sandbox/tmpCode/1756298323373_30
+2025-08-27 20:38:44.218 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 执行第 1 个输入用例: 1 2
+2025-08-27 20:38:44.288 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 执行信息：Exit Code 0, 耗时: 67ms, Output: Hello World
+, Error: 
+2025-08-27 20:38:44.288 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 执行第 2 个输入用例: 3 4
+2025-08-27 20:38:44.353 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 执行信息：Exit Code 0, 耗时: 63ms, Output: Hello World
+, Error: 
+2025-08-27 20:38:44.354 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 代码执行完成，共执行 2 个用例
+2025-08-27 20:38:44.411 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 临时执行容器已删除: 4c9fc08d80d4b7a970170ef1fcbf5de9a538a09122bf37699bbfc4484b809e79
+2025-08-27 20:38:44.412 [http-nio-8080-exec-1] INFO  c.zluolan.zojcodesandbox.JavaCodeSandboxTemplate - 代码执行成功完成
+2025-08-27 20:38:44.412 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 删除代码文件成功: /root/zoj-code-sandbox/tmpCode/1756298323373_30
+2025-08-27 20:42:06.211 [SpringApplicationShutdownHook] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-27 20:42:06.213 [tomcat-shutdown] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-08-27 20:42:10.596 [main] INFO  c.zluolan.zojcodesandbox.ZojCodeSandboxApplication - Starting ZojCodeSandboxApplication using Java 17.0.16 with PID 25338 (/root/zoj-code-sandbox/target/classes started by root in /root/zoj-code-sandbox)
+2025-08-27 20:42:10.597 [main] INFO  c.zluolan.zojcodesandbox.ZojCodeSandboxApplication - The following 1 profile is active: "dev"
+2025-08-27 20:42:11.128 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-08-27 20:42:11.136 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-08-27 20:42:11.137 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-27 20:42:11.137 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-08-27 20:42:11.171 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-27 20:42:11.171 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 552 ms
+2025-08-27 20:42:11.383 [main] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - Docker镜像已存在: openjdk:17-alpine
+2025-08-27 20:42:11.598 [main] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 容器已创建并启动: 8d7bdba1491943bc53f0483bfcfd278300f799e1e1a0c38c169982b61c95cb32
+2025-08-27 20:42:11.743 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-08-27 20:42:11.749 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-08-27 20:42:11.753 [main] INFO  c.zluolan.zojcodesandbox.ZojCodeSandboxApplication - Started ZojCodeSandboxApplication in 1.524 seconds (process running for 1.868)
+2025-08-27 20:42:11.755 [main] INFO  c.zluolan.zojcodesandbox.ZojCodeSandboxApplication - 代码沙箱服务启动成功
+2025-08-27 20:42:26.086 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-27 20:42:26.086 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-27 20:42:26.087 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-08-27 20:42:26.118 [http-nio-8080-exec-1] INFO  c.z.z.controller.CodeSandboxController - 收到代码执行请求，类型: null, 语言: java
+2025-08-27 20:42:26.118 [http-nio-8080-exec-1] INFO  c.z.z.controller.CodeSandboxController - 使用Docker代码沙箱实现（默认）
+2025-08-27 20:42:26.118 [http-nio-8080-exec-1] INFO  c.zluolan.zojcodesandbox.JavaCodeSandboxTemplate - 开始执行代码请求，语言: java，输入用例数量: 2
+2025-08-27 20:42:26.120 [http-nio-8080-exec-1] INFO  c.zluolan.zojcodesandbox.JavaCodeSandboxTemplate - 请求参数校验通过
+2025-08-27 20:42:26.139 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 代码已保存到文件: /root/zoj-code-sandbox/tmpCode/1756298546135_29/Main.java
+2025-08-27 20:42:26.139 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 开始编译代码: /root/zoj-code-sandbox/tmpCode/1756298546135_29/Main.java
+2025-08-27 20:42:26.319 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 临时容器已创建并启动: 8635a8d03e2630dbf5afd28cfb1400de13bb5c39ecbfd70b2273f46e9ea729c2，挂载目录: /root/zoj-code-sandbox/tmpCode/1756298546135_29
+2025-08-27 20:42:26.847 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 编译信息：Exit Code 0, Output: , Error: 
+2025-08-27 20:42:26.848 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 代码编译成功
+2025-08-27 20:42:26.911 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 临时编译容器已删除: 8635a8d03e2630dbf5afd28cfb1400de13bb5c39ecbfd70b2273f46e9ea729c2
+2025-08-27 20:42:26.912 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 开始执行代码，输入用例数量: 2
+2025-08-27 20:42:27.088 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 临时容器已创建并启动: c40e3854b2ef9237530c5315128b31a22446a804e6a366d639d6bf62cec694da，挂载目录: /root/zoj-code-sandbox/tmpCode/1756298546135_29
+2025-08-27 20:42:27.089 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 执行第 1 个输入用例: 1 2
+2025-08-27 20:42:27.156 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 执行信息：Exit Code 0, 耗时: 65ms, Output: Hello World
+, Error: 
+2025-08-27 20:42:27.157 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 执行第 2 个输入用例: 3 4
+2025-08-27 20:42:27.228 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 执行信息：Exit Code 0, 耗时: 69ms, Output: Hello World
+, Error: 
+2025-08-27 20:42:27.228 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 代码执行完成，共执行 2 个用例
+2025-08-27 20:42:27.291 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 临时执行容器已删除: c40e3854b2ef9237530c5315128b31a22446a804e6a366d639d6bf62cec694da
+2025-08-27 20:42:27.293 [http-nio-8080-exec-1] INFO  c.zluolan.zojcodesandbox.JavaCodeSandboxTemplate - 代码执行成功完成
+2025-08-27 20:42:27.293 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 删除代码文件成功: /root/zoj-code-sandbox/tmpCode/1756298546135_29
+2025-08-27 20:43:42.792 [SpringApplicationShutdownHook] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-27 20:43:42.795 [tomcat-shutdown] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-08-27 20:43:44.359 [main] INFO  c.zluolan.zojcodesandbox.ZojCodeSandboxApplication - Starting ZojCodeSandboxApplication using Java 17.0.16 with PID 27681 (/root/zoj-code-sandbox/target/classes started by root in /root/zoj-code-sandbox)
+2025-08-27 20:43:44.360 [main] INFO  c.zluolan.zojcodesandbox.ZojCodeSandboxApplication - The following 1 profile is active: "dev"
+2025-08-27 20:43:44.906 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-08-27 20:43:44.913 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-08-27 20:43:44.914 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-27 20:43:44.915 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-08-27 20:43:44.947 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-27 20:43:44.947 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 554 ms
+2025-08-27 20:43:45.174 [main] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - Docker镜像已存在: openjdk:17-alpine
+2025-08-27 20:43:45.418 [main] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 容器已创建并启动: 904be1be139373f7eb0b84d9be8c7bff5e8dbc539de6caf595479ea448b18ff0
+2025-08-27 20:43:45.592 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-08-27 20:43:45.599 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-08-27 20:43:45.604 [main] INFO  c.zluolan.zojcodesandbox.ZojCodeSandboxApplication - Started ZojCodeSandboxApplication in 1.62 seconds (process running for 2.024)
+2025-08-27 20:43:45.606 [main] INFO  c.zluolan.zojcodesandbox.ZojCodeSandboxApplication - 代码沙箱服务启动成功
+2025-08-27 20:44:01.213 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-27 20:44:01.213 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-27 20:44:01.214 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-08-27 20:44:01.241 [http-nio-8080-exec-1] INFO  c.z.z.controller.CodeSandboxController - 收到代码执行请求，类型: null, 语言: java
+2025-08-27 20:44:01.241 [http-nio-8080-exec-1] INFO  c.z.z.controller.CodeSandboxController - 使用Docker代码沙箱实现（默认）
+2025-08-27 20:44:01.241 [http-nio-8080-exec-1] INFO  c.zluolan.zojcodesandbox.JavaCodeSandboxTemplate - 开始执行代码请求，语言: java，输入用例数量: 2
+2025-08-27 20:44:01.243 [http-nio-8080-exec-1] INFO  c.zluolan.zojcodesandbox.JavaCodeSandboxTemplate - 请求参数校验通过
+2025-08-27 20:44:01.263 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 代码已保存到文件: /root/zoj-code-sandbox/tmpCode/1756298641259_29/Main.java
+2025-08-27 20:44:01.263 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 开始编译代码: /root/zoj-code-sandbox/tmpCode/1756298641259_29/Main.java
+2025-08-27 20:44:01.455 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 临时容器已创建并启动: ab765ea870ae1727d083a4f62e0d263e375ff0cd99735af0be0dae665a39ee94，挂载目录: /root/zoj-code-sandbox/tmpCode/1756298641259_29
+2025-08-27 20:44:01.918 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 编译信息：Exit Code 0, Output: , Error: 
+2025-08-27 20:44:01.918 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 代码编译成功
+2025-08-27 20:44:02.012 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 临时编译容器已删除: ab765ea870ae1727d083a4f62e0d263e375ff0cd99735af0be0dae665a39ee94
+2025-08-27 20:44:02.012 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 开始执行代码，输入用例数量: 2
+2025-08-27 20:44:02.228 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 临时容器已创建并启动: 28778fa52dc7af4a15f01b90e27dc609ae7dd143fec2abcf25634b02a00af530，挂载目录: /root/zoj-code-sandbox/tmpCode/1756298641259_29
+2025-08-27 20:44:02.228 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 执行第 1 个输入用例: 1 2
+2025-08-27 20:44:02.349 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 执行信息：Exit Code 0, 耗时: 119ms, Output: Hello World
+, Error: 
+2025-08-27 20:44:02.350 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 执行第 2 个输入用例: 3 4
+2025-08-27 20:44:02.482 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 执行信息：Exit Code 0, 耗时: 129ms, Output: Hello World
+, Error: 
+2025-08-27 20:44:02.482 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 代码执行完成，共执行 2 个用例
+2025-08-27 20:44:02.558 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 临时执行容器已删除: 28778fa52dc7af4a15f01b90e27dc609ae7dd143fec2abcf25634b02a00af530
+2025-08-27 20:44:02.559 [http-nio-8080-exec-1] INFO  c.zluolan.zojcodesandbox.JavaCodeSandboxTemplate - 代码执行成功完成
+2025-08-27 20:44:02.560 [http-nio-8080-exec-1] INFO  com.zluolan.zojcodesandbox.JavaDockerSandbox - 删除代码文件成功: /root/zoj-code-sandbox/tmpCode/1756298641259_29
